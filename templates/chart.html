@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="controls">
+  <label>Ticker:
+    <select id="ticker">{% for t in tickers %}<option>{{t}}</option>{% endfor %}</select>
+  </label>
+  <label>Timeframe:
+    <select id="timeframe">{% for tf in timeframes %}<option>{{tf}}</option>{% endfor %}</select>
+  </label>
+  <button id="loadBtn">Load</button>
+  <label><input type="checkbox" id="autoRefresh" checked> Auto-refresh 60s</label>
+</div>
+
+<div class="tabs">
+  <button class="tab active" data-tab="live">Live</button>
+  <button class="tab" data-tab="replay">Replay</button>
+  <button class="tab" data-tab="paper">Paper Trading</button>
+</div>
+
+<section id="tab-live" class="panel active">
+  <div id="chart" style="height:1200px;"></div>
+</section>
+
+<section id="tab-replay" class="panel">
+  <div class="replay-controls">
+    <button id="rPlay">▶ Play</button>
+    <button id="rStop">⏸ Stop</button>
+    <button id="rReset">⟲ Reset</button>
+    <label>Speed: <input type="range" id="rSpeed" min="0.25" max="5" step="0.25" value="1"> <span id="rSpeedVal">1x</span></label>
+  </div>
+  <div id="replayChart" style="height:1100px;"></div>
+</section>
+
+<section id="tab-paper" class="panel">
+  <div class="paper-controls">
+    <input id="pQty" type="number" value="10" min="1">
+    <input id="pPrice" type="number" step="0.05" placeholder="Last price auto">
+    <button id="pBuy" class="buy">BUY</button>
+    <button id="pSell" class="sell">SELL</button>
+    <button id="pReset">Reset Account</button>
+  </div>
+  <div id="paperBook"></div>
+</section>
+
+<script src="/static/js/chart.js"></script>
+<script src="/static/js/replay.js"></script>
+<script src="/static/js/paper.js"></script>
+{% endblock %}

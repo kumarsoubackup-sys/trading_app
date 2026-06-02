@@ -1,0 +1,16 @@
+flask==3.0.3
+requests==2.32.3
+gunicorn==22.0.0
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.9.0
+scipy==1.13.1
+flask
+yfinance
+pandas
+numpy
+pytz
+plotly
+hmmlearn
+apscheduler
+EOF

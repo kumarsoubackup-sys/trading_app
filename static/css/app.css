@@ -1,0 +1,15 @@
+body{font-family:Inter,Arial;margin:0;background:#fafafa}
+.topbar{background:#1a237e;color:#fff;padding:10px 20px}
+.topbar a{color:#fff;margin-right:18px;text-decoration:none;font-weight:600}
+main{padding:18px}
+.controls,.replay-controls,.paper-controls{display:flex;gap:12px;align-items:center;margin-bottom:14px}
+button{padding:6px 14px;border:0;border-radius:6px;background:#1a237e;color:#fff;cursor:pointer}
+button.buy{background:#00c853} button.sell{background:#d50000}
+.tabs{margin:10px 0}
+.tab{background:#cfd8dc;color:#000;margin-right:6px}
+.tab.active{background:#1a237e;color:#fff}
+.panel{display:none}.panel.active{display:block}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{border:1px solid #eee;padding:6px 10px;text-align:left;font-size:13px}
+th{background:#455a64;color:#fff}
+.buy-row{background:#e8f5e9}.sell-row{background:#ffebee}
